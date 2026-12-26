@@ -1,0 +1,6 @@
+{
+  "name": "iRattal Qur'an",
+  "description": "Aplikasi murattal Al-Qur'an gratis, tanpa iklan, dengan streaming qari mp3quran.net v3, pemutar latar belakang Media3, Room, dan DataStore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
